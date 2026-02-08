@@ -1,2 +1,2 @@
-# FairDonationPage
-Fair-donation
+# Fair-Donation-Platform
+School Project
